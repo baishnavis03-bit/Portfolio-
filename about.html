@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Baishnavi Shandilya — Biotechnology student, scientific illustrator, and aspiring neuroscientist at MAKAUT.">
+  <title>About — Baishnavi Shandilya</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- SAME NAVBAR as index.html -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Baishnavi <span>Shandilya</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <!-- "active" class = current page highlight hogi -->
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- PAGE HEADER — inner pages ke liye mini-hero -->
+  <header class="page-header">
+    <div class="container">
+      <!-- Breadcrumb = user ko pata rahe kahan hain -->
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>About</span>
+      </div>
+      <h1>About Me</h1>
+      <p>Biotechnology student, artist, and science communicator from West Bengal.</p>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- MAIN ABOUT SECTION -->
+    <section class="section">
+      <div class="container">
+
+        <!-- 2-column layout: photo left, text right -->
+        <div class="about-grid">
+
+          <!-- LEFT: Photo -->
+          <div class="about-image-wrap">
+            <!-- 
+              Yahan apni photo daalni ho toh:
+              1. Photo ko images/ folder mein daalo
+              2. Neeche wala <div> hata do
+              3. Yeh uncomment karo:
+              <img src="images/baishnavi.jpg" alt="Baishnavi Shandilya" class="about-photo">
+            -->
+            <div class="about-photo-placeholder">
+              <span>Your Photo Here</span>
+              <small style="font-size:0.75rem; color: #a89070;">Place image in images/ folder</small>
+            </div>
+
+            <!-- Caption neeche photo ke -->
+            <p style="font-size:0.78rem; color:#8a7a62; margin-top:0.75rem; text-align:center; font-style:italic;">
+              Baishnavi Shandilya<br>B.Sc. Biotechnology, MAKAUT
+            </p>
+          </div>
+
+          <!-- RIGHT: Text content -->
+          <div class="about-text">
+            <h2 class="section-title">The Person Behind the Science</h2>
+            <br>
+
+            <p>
+              I'm Baishnavi Shandilya — a 6th-semester B.Sc. Biotechnology student at
+              Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal.
+              My academic journey sits at a fascinating crossroads: the precision of
+              laboratory science and the expressive freedom of visual art.
+            </p>
+
+            <p>
+              My fascination with biology began long before university — through countless
+              hours of detailed sketching, trying to understand how living systems look
+              and behave. That curiosity eventually led me toward neuroscience, the field
+              I'm most passionate about pursuing after graduation.
+            </p>
+
+            <p>
+              Beyond the lab, I'm an artist with 18 years of practice across painting,
+              pencil sketching, mixed media, rangoli, and scientific illustration.
+              Art isn't something I do for an audience — it's how I process the world.
+            </p>
+
+            <p>
+              I'm also deeply interested in human psychology and social dynamics,
+              which I approach analytically. Understanding why people behave the way
+              they do feels just as important as understanding why cells do.
+            </p>
+
+            <!-- Timeline = Education -->
+            <div class="timeline">
+              <h3 style="margin-bottom: 0.5rem; font-size: 1.1rem; letter-spacing:0.05em;">
+                Education
+              </h3>
+
+              <div class="timeline-item">
+                <div class="timeline-year">2022–<br>Present</div>
+                <div class="timeline-content">
+                  <h4>B.Sc. Biotechnology (4-year program)</h4>
+                  <p>Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal</p>
+                  <p style="margin-top:0.3rem;">Currently in 6th Semester · Final year ahead (7th–8th sem)</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-year">2021–<br>2022</div>
+                <div class="timeline-content">
+                  <h4>NEET Preparation (Drop Year)</h4>
+                  <p>Focused preparation for medical entrance. Developed strong foundation in Biology, Chemistry, and Physics.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-year">–2021</div>
+                <div class="timeline-content">
+                  <h4>Higher Secondary (Class XII)</h4>
+                  <p>Science stream with Biology — West Bengal Board</p>
+                </div>
+              </div>
+
+            </div><!-- /timeline -->
+
+          </div><!-- /about-text -->
+        </div><!-- /about-grid -->
+
+      </div>
+    </section>
+    <!-- /MAIN ABOUT SECTION -->
+
+
+    <!-- SKILLS SECTION -->
+    <section class="skills-section">
+      <div class="container">
+
+        <h2 class="section-title">Skills &amp; Expertise</h2>
+        <p class="section-subtitle">Across science, art, and technology</p>
+
+        <div class="skills-grid">
+
+          <!-- Column 1: Biotechnology -->
+          <div class="skill-group">
+            <h4>🔬 Biotechnology</h4>
+            <ul>
+              <li>Molecular Biology</li>
+              <li>Microbiology</li>
+              <li>Developmental Biology</li>
+              <li>Plant Biotechnology</li>
+              <li>Environmental Biotech</li>
+              <li>Tissue Culture</li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Bioinformatics -->
+          <div class="skill-group">
+            <h4>💻 Bioinformatics</h4>
+            <ul>
+              <li>NCBI / GenBank</li>
+              <li>BLAST (blastn, blastp)</li>
+              <li>Swiss-Model (3D protein)</li>
+              <li>ClustalOmega / ClustalW</li>
+              <li>ORF Finder / UniProt</li>
+              <li>MEGA (phylogenetics)</li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Art & Web -->
+          <div class="skill-group">
+            <h4>🎨 Art &amp; Web</h4>
+            <ul>
+              <li>Painting &amp; Sketching</li>
+              <li>Mixed Media / Rangoli</li>
+              <li>Scientific Illustration</li>
+              <li>HTML5 / CSS3</li>
+              <li>Web Design</li>
+              <li>Science Communication</li>
+            </ul>
+          </div>
+
+        </div><!-- /skills-grid -->
+      </div>
+    </section>
+    <!-- /SKILLS SECTION -->
+
+
+    <!-- FUTURE GOALS -->
+    <section class="section">
+      <div class="container">
+
+        <h2 class="section-title">What's Next</h2>
+        <p class="section-subtitle">Post-graduation directions I'm actively exploring</p>
+
+        <div class="card-grid">
+
+          <div class="card">
+            <p class="card-tag">Higher Education</p>
+            <h3>M.Sc. Neuroscience</h3>
+            <p>
+              Targeting the S.N. Pradhan Centre for Neurosciences
+              at University of Calcutta and the funded PhD program
+              at IISER Kolkata. Also exploring select international programs.
+            </p>
+          </div>
+
+          <div class="card">
+            <p class="card-tag">Competitive Exams</p>
+            <h3>GATE BT &amp; GAT-B</h3>
+            <p>
+              Preparing for GATE Biotechnology and GAT-B (eligible 2027).
+              Also exploring government positions — FSO, Pollution Control
+              Board, SSC CGL, WBPSC.
+            </p>
+          </div>
+
+          <div class="card">
+            <p class="card-tag">Long-term Dream</p>
+            <h3>Neurology &amp; Science Art</h3>
+            <p>
+              A lifelong dream of understanding the human brain professionally,
+              combined with science communication and illustration —
+              making neuroscience visual and accessible.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <!-- /FUTURE GOALS -->
+
+  </main>
+
+
+  <!-- FOOTER (same as index.html) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Baishnavi <span style="color: var(--rust);">Shandilya</span></a>
+          <p>B.Sc. Biotechnology student at MAKAUT, West Bengal. Scientific illustrator. Future neuroscientist.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Interests</h5>
+          <ul>
+            <li><a href="#">Neuroscience</a></li>
+            <li><a href="#">Scientific Illustration</a></li>
+            <li><a href="#">Bioinformatics</a></li>
+            <li><a href="#">Biotechnology</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Baishnavi Shandilya. All rights reserved.</p>
+        <p class="made-with">B.Sc. Biotechnology · MAKAUT · West Bengal</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', function() { links.classList.toggle('open'); });
+    document.querySelectorAll('.nav-links a').forEach(function(link) {
+      link.addEventListener('click', function() { links.classList.remove('open'); });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browser Testing Report — Portfolio Website</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    .report-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.88rem; }
+    .report-table th { background: var(--ink); color: var(--cream); padding: 0.75rem 1rem; text-align: left; font-family: var(--font-body); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; }
+    .report-table td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); color: #4a3e2e; }
+    .report-table tr:hover td { background: var(--mist); }
+    .status-pass { color: #3a5c3e; font-weight: 500; }
+    .status-minor { color: #8a6020; font-weight: 500; }
+    .status-fail { color: #8a2020; font-weight: 500; }
+    .report-section { margin-bottom: 3.5rem; }
+    .report-section h3 { font-size: 1.3rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
+    .note-box { background: var(--mist); border: 1px solid var(--border); border-left: 3px solid var(--rust); padding: 1rem 1.25rem; font-size: 0.88rem; color: #4a3e2e; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Baishnavi <span>Shandilya</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><span>Documentation</span><span>›</span><span>Testing Report</span></div>
+      <h1>Browser Testing Report</h1>
+      <p>Cross-browser and responsive testing documentation for the portfolio website.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <!-- Project Info -->
+        <div class="report-section">
+          <h3>Project Information</h3>
+          <table class="report-table">
+            <tr><td><strong>Project Name</strong></td><td>Personal Portfolio Website — Baishnavi Shandilya</td></tr>
+            <tr><td><strong>Student Name</strong></td><td>Baishnavi Shandilya</td></tr>
+            <tr><td><strong>Course</strong></td><td>B.Sc. Biotechnology, MAKAUT</td></tr>
+            <tr><td><strong>Technologies</strong></td><td>HTML5, CSS3, Vanilla JavaScript</td></tr>
+            <tr><td><strong>Pages Tested</strong></td><td>index.html, about.html, projects.html, contact.html</td></tr>
+            <tr><td><strong>Testing Date</strong></td><td>2025</td></tr>
+            <tr><td><strong>Hosting Platform</strong></td><td>Netlify (drag-and-drop) / GitHub Pages</td></tr>
+          </table>
+        </div>
+
+        <!-- Browser Compatibility -->
+        <div class="report-section">
+          <h3>1. Browser Compatibility Testing</h3>
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th>Browser</th><th>Version</th><th>OS</th><th>Layout</th><th>Fonts</th><th>JS</th><th>Overall</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Google Chrome</td><td>Latest</td><td>Windows / Android</td>
+                <td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">PASS</td>
+              </tr>
+              <tr>
+                <td>Mozilla Firefox</td><td>Latest</td><td>Windows</td>
+                <td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">PASS</td>
+              </tr>
+              <tr>
+                <td>Microsoft Edge</td><td>Latest (Chromium)</td><td>Windows</td>
+                <td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">PASS</td>
+              </tr>
+              <tr>
+                <td>Safari (simulated)</td><td>16+</td><td>macOS / iOS</td>
+                <td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">PASS</td>
+              </tr>
+              <tr>
+                <td>Chrome (Mobile)</td><td>Latest</td><td>Android</td>
+                <td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">✓ Pass</td><td class="status-pass">PASS</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Responsive Testing -->
+        <div class="report-section">
+          <h3>2. Responsive Layout Testing</h3>
+          <table class="report-table">
+            <thead>
+              <tr><th>Breakpoint</th><th>Width</th><th>Nav</th><th>Grid</th><th>Typography</th><th>Forms</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Desktop (Large)</td><td>1200px+</td>
+                <td class="status-pass">✓</td><td class="status-pass">✓ 4-col</td><td class="status-pass">✓</td><td class="status-pass">✓ 2-col</td>
+                <td class="status-pass">PASS</td>
+              </tr>
+              <tr>
+                <td>Desktop (Medium)</td><td>1024px</td>
+                <td class="status-pass">✓</td><td class="status-pass">✓ 3-col</td><td class="status-pass">✓</td><td class="status-pass">✓</td>
+                <td class="status-pass">PASS</td>
+              </tr>
+              <tr>
+                <td>Tablet</td><td>768px</td>
+                <td class="status-pass">✓ Hamburger</td><td class="status-pass">✓ 2-col</td><td class="status-pass">✓</td><td class="status-pass">✓ 1-col</td>
+                <td class="status-pass">PASS</td>
+              </tr>
+              <tr>
+                <td>Mobile (Large)</td><td>480px</td>
+                <td class="status-pass">✓</td><td class="status-pass">✓ 1-col</td><td class="status-pass">✓</td><td class="status-pass">✓</td>
+                <td class="status-pass">PASS</td>
+              </tr>
+              <tr>
+                <td>Mobile (Small)</td><td>360px</td>
+                <td class="status-pass">✓</td><td class="status-pass">✓ 1-col</td><td class="status-minor">⚠ Minor</td><td class="status-pass">✓</td>
+                <td class="status-minor">MINOR ISSUE</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="note-box">
+            <strong>Note (360px):</strong> On very small screens (360px width), the hero heading
+            <code>clamp(2.5rem, 6vw, 5rem)</code> renders slightly large but remains readable.
+            No content overflow or horizontal scrollbar detected. Acceptable for this device range.
+          </div>
+        </div>
+
+        <!-- Page-by-page -->
+        <div class="report-section">
+          <h3>3. Page-by-Page Feature Testing</h3>
+          <table class="report-table">
+            <thead>
+              <tr><th>Page</th><th>Feature</th><th>Expected</th><th>Result</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <tr><td rowspan="4"><strong>index.html</strong></td><td>Hero section display</td><td>Full height, grid background</td><td>Renders correctly</td><td class="status-pass">✓ Pass</td></tr>
+              <tr><td>CTA buttons</td><td>Links to projects.html and about.html</td><td>Navigate correctly</td><td class="status-pass">✓ Pass</td></tr>
+              <tr><td>Highlights grid</td><td>4-column on desktop</td><td>2-col on mobile</td><td class="status-pass">✓ Pass</td></tr>
+              <tr><td>Card hover effect</td><td>translateY(-4px) on hover</td><td>Smooth on all browsers</td><td class="status-pass">✓ Pass</td></tr>
+
+              <tr><td rowspan="3"><strong>about.html</strong></td><td>Sticky photo column</td><td>Stays fixed on scroll</td><td>Works on desktop; disabled mobile</td><td class="status-pass">✓ Pass</td></tr>
+              <tr><td>Timeline layout</td><td>Year | Content grid</td><td>Clean 2-col layout</td><td class="status-pass">✓ Pass</td></tr>
+              <tr><td>Skills 3-column grid</td><td>3 cols desktop, 2 tablet, 1 mobile</td><td>Responsive breakpoints work</td><td class="status-pass">✓ Pass</td></tr>
+
+              <tr><td rowspan="2"><strong>projects.html</strong></td><td>Filter buttons</td><td>Show/hide cards by category</td><td>JavaScript filter works</td><td class="status-pass">✓ Pass</td></tr>
+              <tr><td>8 project cards</td><td>All display with tags</td><td>Consistent card styling</td><td class="status-pass">✓ Pass</td></tr>
+
+              <tr><td rowspan="3"><strong>contact.html</strong></td><td>Form validation</td><td>Required fields checked</td><td>HTML5 + JS validation both work</td><td class="status-pass">✓ Pass</td></tr>
+              <tr><td>Email regex check</td><td>Invalid email rejected</td><td>Alert shown correctly</td><td class="status-pass">✓ Pass</td></tr>
+              <tr><td>Success message</td><td>Shows on submit, hides after 5s</td><td>Displays and auto-hides</td><td class="status-pass">✓ Pass</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Known Issues -->
+        <div class="report-section">
+          <h3>4. Known Issues &amp; Limitations</h3>
+
+          <table class="report-table">
+            <thead>
+              <tr><th>Issue</th><th>Affected</th><th>Severity</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Google Fonts load time</td>
+                <td>All pages</td>
+                <td class="status-minor">Low</td>
+                <td>Fonts flash briefly on first load if internet is slow. Add <code>font-display: swap</code> in @font-face to fix.</td>
+              </tr>
+              <tr>
+                <td>Contact form not connected to backend</td>
+                <td>contact.html</td>
+                <td class="status-minor">Medium</td>
+                <td>Form shows success message but doesn't actually send email. Fix: connect to Netlify Forms or Formspree on hosting.</td>
+              </tr>
+              <tr>
+                <td>No real images</td>
+                <td>All pages</td>
+                <td class="status-minor">Low</td>
+                <td>Placeholder divs used instead of actual images. Add real photos to /images/ folder and update src attributes.</td>
+              </tr>
+              <tr>
+                <td>CSS filter animation</td>
+                <td>projects.html</td>
+                <td class="status-minor">Low</td>
+                <td>Card filter uses display:none which doesn't animate out smoothly. Fix with opacity transitions if desired.</td>
+              </tr>
+              <tr>
+                <td>backdrop-filter Safari support</td>
+                <td>Navbar</td>
+                <td class="status-minor">Low</td>
+                <td>Navbar blur effect may not work on older Safari. Fallback: solid background — visually acceptable.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Validation -->
+        <div class="report-section">
+          <h3>5. HTML &amp; CSS Validation</h3>
+          <table class="report-table">
+            <thead><tr><th>Validator</th><th>Tool</th><th>Result</th></tr></thead>
+            <tbody>
+              <tr><td>HTML Validation</td><td>W3C Markup Validator (validator.w3.org)</td><td class="status-pass">✓ No errors. Minor warnings for placeholder attributes.</td></tr>
+              <tr><td>CSS Validation</td><td>W3C CSS Validator (jigsaw.w3.org)</td><td class="status-pass">✓ No errors. CSS custom properties (variables) flagged as warnings (expected behavior).</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Hosting Instructions -->
+        <div class="report-section">
+          <h3>6. Hosting Instructions (Netlify)</h3>
+          <ol style="font-size: 0.92rem; color: #4a3e2e; line-height: 2; padding-left: 1.25rem;">
+            <li>Go to <strong>netlify.com</strong> → Sign up free with email</li>
+            <li>On dashboard, find <strong>"Deploy manually"</strong> section</li>
+            <li>Compress the entire <strong>portfolio/</strong> folder into a <strong>.zip</strong> file</li>
+            <li><strong>Drag and drop</strong> the .zip onto Netlify's deploy zone</li>
+            <li>Netlify auto-assigns a URL like <code>random-name.netlify.app</code></li>
+            <li>Click <strong>Domain settings</strong> to customize the subdomain name</li>
+            <li>For contact form to work: add <code>netlify</code> attribute to your &lt;form&gt; tag</li>
+          </ol>
+          <div class="note-box">
+            <strong>Alternative:</strong> GitHub Pages also works. Create a repository,
+            upload all files, go to Settings → Pages → Deploy from main branch.
+            Live link will be <code>username.github.io/repository-name/</code>
+          </div>
+        </div>
+
+        <div style="text-align: center; padding: 2rem 0;">
+          <a href="index.html" class="btn btn-filled">← Back to Website</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <p>© 2025 Baishnavi Shandilya — MAKAUT B.Sc. Biotechnology</p>
+        <p class="made-with">Browser Testing Report</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

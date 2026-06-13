@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<!-- DOCTYPE = browser ko batao ki yeh HTML5 hai -->
+
+<html lang="en">
+<!-- lang="en" = screen readers ke liye language specify karo -->
+
+<head>
+  <!-- HEAD section = page ke baare mein info, user ko nahi dikhta -->
+
+  <meta charset="UTF-8">
+  <!-- charset = letters/symbols properly dikhenge -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- viewport = mobile pe sahi size mein dikhe -->
+
+  <meta name="description" content="Baishnavi Shandilya — Biotechnology student and scientific illustrator at MAKAUT. Portfolio of research projects, scientific illustration, and web development.">
+  <!-- description = Google search mein jo text dikhega -->
+
+  <title>Baishnavi Shandilya — Biotechnology & Scientific Illustration</title>
+
+  <!-- External CSS link karna — yahan se style.css jud raha hai -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Fonts preconnect = fonts jaldi load hon -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+  <!-- ============================
+       NAVIGATION BAR
+       Har page pe same rahega
+       ============================ -->
+  <nav class="navbar">
+    <div class="container">
+
+      <!-- Logo / Name -->
+      <a href="index.html" class="nav-logo">Baishnavi <span>Shandilya</span></a>
+
+      <!-- Hamburger button — sirf mobile pe dikhega -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <!-- ul = unordered list, li = list item -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </div>
+  </nav>
+  <!-- /NAVBAR -->
+
+
+  <!-- ============================
+       MAIN CONTENT
+       <main> semantic element = screen readers ko pata chale
+       ============================ -->
+  <main>
+
+    <!-- HERO SECTION — pehli cheez jo user dekhta hai -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+
+          <!-- Small tag line -->
+          <p class="hero-tag">B.Sc. Biotechnology · MAKAUT, West Bengal</p>
+
+          <!-- Main heading — h1 puri page pe sirf ek hona chahiye -->
+          <h1>
+            Science meets<br>
+            <em>Creative Vision</em>
+          </h1>
+
+          <!-- Description paragraph -->
+          <p class="hero-desc">
+            Biotechnology student with a passion for neuroscience,
+            scientific illustration, and building at the intersection
+            of biology and art. Exploring the microscopic world —
+            one drawing and one experiment at a time.
+          </p>
+
+          <!-- CTA = Call to Action buttons -->
+          <div class="hero-cta">
+            <a href="projects.html" class="btn btn-filled">View My Work</a>
+            <a href="about.html" class="btn">Learn More</a>
+          </div>
+
+        </div><!-- /hero-content -->
+      </div><!-- /container -->
+
+      <!-- Decorative circle — pure CSS, koi meaning nahi -->
+      <div class="hero-deco"></div>
+
+    </section>
+    <!-- /HERO -->
+
+
+    <!-- HIGHLIGHTS SECTION — stats/numbers -->
+    <section class="highlights">
+      <div class="container">
+        <div class="highlights-grid">
+
+          <div class="highlight-item">
+            <h3>18+</h3>
+            <p>Years in Art</p>
+          </div>
+
+          <div class="highlight-item">
+            <h3>6th</h3>
+            <p>Semester, MAKAUT</p>
+          </div>
+
+          <div class="highlight-item">
+            <h3>5+</h3>
+            <p>Art Mediums</p>
+          </div>
+
+          <div class="highlight-item">
+            <h3>∞</h3>
+            <p>Curiosity</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- /HIGHLIGHTS -->
+
+
+    <!-- FEATURED WORK SECTION -->
+    <section class="section">
+      <div class="container">
+
+        <h2 class="section-title">Featured Work</h2>
+        <p class="section-subtitle">A selection of recent projects across research, illustration & technology</p>
+
+        <!-- Card Grid — auto-responsive columns -->
+        <div class="card-grid">
+
+          <!-- Card 1 -->
+          <article class="card">
+            <!-- <article> = self-contained piece of content -->
+            <p class="card-tag">Biotechnology · Research</p>
+            <h3>Medical Microbots</h3>
+            <p>
+              Undergraduate research paper exploring nanotechnology-based
+              medical microbots for targeted drug delivery.
+              Presented as a science exhibition poster (MICROBOT).
+            </p>
+            <br>
+            <a href="projects.html" class="btn" style="font-size:0.75rem; padding: 0.5rem 1.25rem;">Read More →</a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <p class="card-tag">Scientific Illustration · Art</p>
+            <h3>Lab Notebook Illustrations</h3>
+            <p>
+              18 years of multi-disciplinary art practice: painting,
+              pencil sketching, mixed media, rangoli, and scientific
+              illustration rooted in biology and nature.
+            </p>
+            <br>
+            <a href="projects.html" class="btn" style="font-size:0.75rem; padding: 0.5rem 1.25rem;">Explore Gallery →</a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <p class="card-tag">Bioinformatics · Web</p>
+            <h3>Protein Structure Analysis</h3>
+            <p>
+              End-to-end bioinformatics pipeline: NCBI → BLAST → Swiss-Model
+              → UniProt → ClustalOmega. Analyzed insulin protein structure
+              independently on Android.
+            </p>
+            <br>
+            <a href="projects.html" class="btn" style="font-size:0.75rem; padding: 0.5rem 1.25rem;">See Pipeline →</a>
+          </article>
+
+        </div><!-- /card-grid -->
+
+        <!-- Center-aligned "View All" button -->
+        <div style="text-align: center; margin-top: 3rem;">
+          <a href="projects.html" class="btn">View All Projects</a>
+        </div>
+
+      </div>
+    </section>
+    <!-- /FEATURED WORK -->
+
+
+    <!-- INTERESTS STRIP -->
+    <section class="section" style="background: var(--mist); padding: 4rem 0;">
+      <div class="container">
+
+        <h2 class="section-title">Areas of Interest</h2>
+        <p class="section-subtitle">Where I spend my intellectual energy</p>
+
+        <div class="card-grid" style="margin-top: 1rem;">
+
+          <div class="card">
+            <p class="card-tag">Science</p>
+            <h3>Neuroscience</h3>
+            <p>
+              Deeply interested in the science of brain and behavior —
+              targeting M.Sc. Neuroscience at University of Calcutta
+              (S.N. Pradhan Centre) and IISER Kolkata.
+            </p>
+          </div>
+
+          <div class="card">
+            <p class="card-tag">Art &amp; Design</p>
+            <!-- &amp; = HTML entity for & symbol -->
+            <h3>Scientific Illustration</h3>
+            <p>
+              Bridging the gap between science and visual communication.
+              Detailed biological sketches, cell diagrams, and
+              mixed-media explorations.
+            </p>
+          </div>
+
+          <div class="card">
+            <p class="card-tag">Technology</p>
+            <h3>Bioinformatics</h3>
+            <p>
+              Computational analysis of biological data: sequence
+              alignment, protein modeling, and evolutionary analysis
+              using MEGA, ClustalW, BLAST.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- /INTERESTS -->
+
+
+    <!-- CALL TO ACTION STRIP -->
+    <section class="section" style="text-align: center;">
+      <div class="container">
+        <h2 style="font-style: italic; font-weight: 400; max-width: 550px; margin: 0 auto 1.5rem;">
+          "Somewhere between the microscope and the sketchpad."
+        </h2>
+        <p style="color: #5a4e3c; margin-bottom: 2rem; max-width: 400px; margin-left: auto; margin-right: auto;">
+          Interested in collaborating, discussing science, or just saying hello?
+        </p>
+        <a href="contact.html" class="btn btn-filled">Get In Touch</a>
+      </div>
+    </section>
+
+  </main>
+  <!-- /MAIN -->
+
+
+  <!-- ============================
+       FOOTER — har page pe same
+       ============================ -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Baishnavi <span style="color: var(--rust);">Shandilya</span></a>
+          <p>
+            B.Sc. Biotechnology student at MAKAUT, West Bengal.
+            Scientific illustrator. Future neuroscientist.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Interests -->
+        <div class="footer-col">
+          <h5>Interests</h5>
+          <ul>
+            <li><a href="#">Neuroscience</a></li>
+            <li><a href="#">Scientific Illustration</a></li>
+            <li><a href="#">Bioinformatics</a></li>
+            <li><a href="#">Biotechnology</a></li>
+          </ul>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>© 2025 Baishnavi Shandilya. All rights reserved.</p>
+        <p class="made-with">B.Sc. Biotechnology · MAKAUT · West Bengal</p>
+      </div>
+
+    </div>
+  </footer>
+  <!-- /FOOTER -->
+
+
+  <!-- JavaScript — yahan page ke end mein daalo
+       Taaki pehle HTML load ho, phir JS run ho -->
+  <script>
+    // Mobile nav toggle
+    // getElementById = HTML element dhundhta hai uske ID se
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+
+    toggle.addEventListener('click', function() {
+      // classList.toggle = agar class hai toh hata do, nahi hai toh add karo
+      links.classList.toggle('open');
+    });
+
+    // Close nav when any link is clicked (mobile UX)
+    document.querySelectorAll('.nav-links a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        links.classList.remove('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

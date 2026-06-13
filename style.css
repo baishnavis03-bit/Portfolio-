@@ -1,0 +1,963 @@
+/* =============================================
+   BAISHNAVI SHANDILYA — PORTFOLIO
+   Theme: Scientific Elegance
+   
+   CSS Variables = ek jagah color/font define karo,
+   poori site mein use hoga automatically
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+
+/* ---------- ROOT VARIABLES ----------
+   Yahan sab colors define hain.
+   Agar ek color change karna ho,
+   sirf ek jagah badlo — poori site update ho jaegi!
+*/
+:root {
+  --cream:      #f5f0e8;   /* background — warm paper tone */
+  --ink:        #2c2416;   /* main text — dark brown-black */
+  --rust:       #b85c2a;   /* accent — like dried ink */
+  --sage:       #5a7a5e;   /* secondary accent — lab green */
+  --mist:       #e8e2d6;   /* cards, subtle backgrounds */
+  --border:     #d4c9b0;   /* dividers */
+  --font-display: 'Cormorant Garamond', serif;  /* headings — elegant serif */
+  --font-body:    'DM Sans', sans-serif;         /* body text — clean */
+}
+
+/* ---------- RESET ----------
+   Browser apne default styles deta hai.
+   Yeh reset un sab ko hata deta hai
+   taaki hum fresh start se kaam karein.
+*/
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* padding add karne se element bada nahi hoga */
+}
+
+/* ---------- BASE STYLES ---------- */
+html {
+  scroll-behavior: smooth; /* anchor links smoothly scroll karein */
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--cream);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.7;      /* lines ke beech space */
+  font-weight: 300;
+}
+
+img {
+  max-width: 100%;       /* images kabhi apne container se badi nahi hongi */
+  display: block;
+}
+
+a {
+  color: var(--rust);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- TYPOGRAPHY ---------- */
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+h1 { font-size: clamp(2.5rem, 6vw, 5rem); }   /* clamp = mobile pe chhota, desktop pe bada */
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+h3 { font-size: 1.5rem; }
+
+/* ---------- UTILITY CLASSES ----------
+   Ye classes kisi bhi element pe laga sakte ho
+*/
+.container {
+  max-width: 1100px;
+  margin: 0 auto;          /* center align */
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  margin-bottom: 0.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+/* Title ke neeche decorative line */
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: var(--rust);
+  margin-top: 0.5rem;
+}
+
+.section-subtitle {
+  color: #6b5c42;
+  margin-bottom: 3rem;
+  font-style: italic;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  border: 1.5px solid var(--ink);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;  /* hover pe smoothly change ho */
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: var(--ink);
+  color: var(--cream);
+  text-decoration: none;
+}
+
+.btn-filled {
+  background: var(--rust);
+  border-color: var(--rust);
+  color: white;
+}
+
+.btn-filled:hover {
+  background: #9a4a20;
+  border-color: #9a4a20;
+}
+
+/* ---------- NAVIGATION ----------
+   Position: sticky = scroll karo toh bhi upar rahega
+*/
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;           /* sab cheez ke upar rahega */
+  background: rgba(245, 240, 232, 0.95);  /* thoda transparent */
+  backdrop-filter: blur(8px);             /* peeche blur effect */
+  border-bottom: 1px solid var(--border);
+  padding: 1.25rem 0;
+  transition: box-shadow 0.3s ease;
+}
+
+.navbar .container {
+  display: flex;           /* flexbox = horizontal layout */
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo / Site Name */
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.nav-logo span {
+  color: var(--rust);     /* last name ko alag color */
+}
+
+/* Nav Links */
+.nav-links {
+  list-style: none;       /* bullet points hata do */
+  display: flex;
+  gap: 2.5rem;
+}
+
+.nav-links a {
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 400;
+  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;  /* invisible border initially */
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--rust);
+  border-bottom-color: var(--rust);  /* hover pe visible ho jaata hai */
+}
+
+/* Mobile menu toggle — by default hidden */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 4px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 1.5px;
+  background: var(--ink);
+  transition: all 0.3s ease;
+}
+
+/* ---------- HERO SECTION (HOME PAGE) ---------- */
+.hero {
+  min-height: calc(100vh - 70px);  /* full screen height minus navbar */
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 4rem 0;
+}
+
+/* Background decorative grid — sirf visual, koi meaning nahi */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity: 0.4;
+}
+
+.hero-content {
+  position: relative;   /* grid ke upar dikhega */
+  z-index: 1;
+  max-width: 720px;
+}
+
+.hero-tag {
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rust);
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hero-tag::before {
+  content: '';
+  display: block;
+  width: 30px;
+  height: 1px;
+  background: var(--rust);
+}
+
+.hero h1 {
+  margin-bottom: 1.5rem;
+  font-weight: 400;   /* light weight headings look elegant */
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--rust);
+}
+
+.hero-desc {
+  font-size: 1.05rem;
+  color: #5a4e3c;
+  max-width: 520px;
+  margin-bottom: 2.5rem;
+  line-height: 1.8;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;    /* mobile pe wrap ho jaaye */
+}
+
+/* Floating decorative element — bottom right corner */
+.hero-deco {
+  position: absolute;
+  right: -100px;
+  bottom: -100px;
+  width: 500px;
+  height: 500px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  opacity: 0.5;
+}
+
+.hero-deco::before {
+  content: '';
+  position: absolute;
+  inset: 40px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
+
+/* ---------- STATS / HIGHLIGHTS ---------- */
+.highlights {
+  padding: 3.5rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--mist);
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);  /* 4 equal columns */
+  gap: 2rem;
+  text-align: center;
+}
+
+.highlight-item h3 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--rust);
+  font-family: var(--font-display);
+}
+
+.highlight-item p {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #6b5c42;
+  margin-top: 0.25rem;
+}
+
+/* ---------- CARDS ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  /* auto-fit = jagah ke hisaab se columns ban jaenge */
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);  /* hover pe thoda utha jaata hai */
+  box-shadow: 0 12px 30px rgba(44, 36, 22, 0.08);
+}
+
+.card-tag {
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--rust);
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.card h3 {
+  margin-bottom: 0.75rem;
+  font-size: 1.3rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #5a4e3c;
+  line-height: 1.7;
+}
+
+/* ---------- ABOUT PAGE ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;  /* left thoda chhota, right bada */
+  gap: 5rem;
+  align-items: start;
+}
+
+.about-image-wrap {
+  position: sticky;
+  top: 100px;             /* scroll karne pe yeh jagah pe rahega */
+}
+
+.about-photo {
+  width: 100%;
+  aspect-ratio: 3/4;       /* portrait ratio */
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+/* Placeholder jab photo na ho */
+.about-photo-placeholder {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--mist);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: #8a7a62;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+.about-photo-placeholder::before {
+  content: '✦';
+  font-size: 2rem;
+  color: var(--border);
+}
+
+.about-text h2 {
+  margin-bottom: 1.5rem;
+}
+
+.about-text p {
+  color: #4a3e2e;
+  margin-bottom: 1.2rem;
+  font-size: 0.97rem;
+}
+
+/* Timeline — education history */
+.timeline {
+  margin-top: 3rem;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.timeline-year {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  color: var(--rust);
+  font-weight: 600;
+  padding-top: 0.2rem;
+}
+
+.timeline-content h4 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-content p {
+  font-size: 0.85rem;
+  color: #6b5c42;
+  margin: 0;
+}
+
+/* Skills Section */
+.skills-section {
+  background: var(--mist);
+  padding: 4rem 0;
+  margin-top: 4rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.skill-group h4 {
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--rust);
+  margin-bottom: 1rem;
+  font-family: var(--font-body);
+  font-weight: 500;
+}
+
+.skill-group ul {
+  list-style: none;
+}
+
+.skill-group li {
+  font-size: 0.9rem;
+  color: var(--ink);
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skill-group li::before {
+  content: '—';
+  color: var(--border);
+  font-size: 0.7rem;
+}
+
+/* ---------- PROJECTS PAGE ---------- */
+.projects-filter {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.filter-btn {
+  padding: 0.4rem 1.2rem;
+  border: 1px solid var(--border);
+  background: transparent;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: #6b5c42;
+  font-family: var(--font-body);
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--cream);
+}
+
+.project-card {
+  background: white;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(44, 36, 22, 0.1);
+}
+
+/* Image placeholder with aspect ratio */
+.project-img {
+  aspect-ratio: 16/10;
+  background: var(--mist);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--border);
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-style: italic;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Each project gets a unique background tint */
+.project-img.bio  { background: #edf3ee; }
+.project-img.art  { background: #f3ede6; }
+.project-img.web  { background: #e8edf3; }
+.project-img.research { background: #f0ecea; }
+
+.project-img-label {
+  font-size: 3rem;
+  opacity: 0.2;
+}
+
+.project-body {
+  padding: 1.75rem;
+}
+
+.project-body .card-tag {
+  margin-bottom: 0.5rem;
+}
+
+.project-body h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.project-body p {
+  font-size: 0.87rem;
+  color: #5a4e3c;
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.6rem;
+  background: var(--mist);
+  border: 1px solid var(--border);
+  color: #6b5c42;
+  text-transform: uppercase;
+}
+
+/* ---------- CONTACT PAGE ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+.contact-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-info > p {
+  font-size: 0.9rem;
+  color: #5a4e3c;
+  margin-bottom: 2.5rem;
+  line-height: 1.8;
+}
+
+.contact-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.contact-detail-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.contact-icon {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.9rem;
+}
+
+.contact-detail-text strong {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rust);
+  font-weight: 500;
+  margin-bottom: 0.15rem;
+}
+
+.contact-detail-text span {
+  font-size: 0.88rem;
+  color: #4a3e2e;
+}
+
+/* Contact Form */
+.contact-form {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 2.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b5c42;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+/* Required field asterisk */
+.form-group label span {
+  color: var(--rust);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  background: var(--cream);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--ink);
+  transition: border-color 0.2s ease;
+  outline: none;      /* browser ka default outline hata do */
+  appearance: none;   /* browser ka default styling hata do */
+}
+
+/* Focus state — user jab type kare */
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--rust);
+}
+
+.form-group textarea {
+  resize: vertical;   /* sirf upar-neeche resize ho */
+  min-height: 130px;
+}
+
+/* Form submit area */
+.form-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.form-note {
+  font-size: 0.78rem;
+  color: #8a7a62;
+  font-style: italic;
+}
+
+/* Success message — by default hidden */
+.form-success {
+  display: none;
+  padding: 1rem;
+  background: #edf3ee;
+  border: 1px solid #a8c8ac;
+  color: #3a5c3e;
+  font-size: 0.88rem;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: var(--ink);
+  color: rgba(245, 240, 232, 0.7);
+  padding: 3.5rem 0 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.footer-brand .nav-logo {
+  color: var(--cream);
+  font-size: 1.3rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.footer-brand p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  max-width: 260px;
+}
+
+.footer-col h5 {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(245, 240, 232, 0.4);
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-col a {
+  color: rgba(245, 240, 232, 0.7);
+  font-size: 0.88rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-col a:hover {
+  color: var(--cream);
+  text-decoration: none;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(245, 240, 232, 0.1);
+  padding-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.footer-bottom p {
+  font-size: 0.78rem;
+}
+
+.footer-bottom .made-with {
+  color: rgba(245, 240, 232, 0.4);
+  font-size: 0.75rem;
+}
+
+/* ---------- PAGE HEADER (inner pages) ---------- */
+.page-header {
+  background: var(--mist);
+  border-bottom: 1px solid var(--border);
+  padding: 4rem 0 3rem;
+}
+
+.page-header .breadcrumb {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a7a62;
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.page-header .breadcrumb a {
+  color: #8a7a62;
+}
+
+.page-header .breadcrumb span {
+  color: var(--rust);
+}
+
+.page-header h1 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin-bottom: 0.75rem;
+}
+
+.page-header p {
+  color: #5a4e3c;
+  max-width: 520px;
+  font-size: 0.97rem;
+}
+
+/* ---------- RESPONSIVE (Mobile screens) ----------
+   @media query = screen width ke hisaab se CSS change karo
+   max-width: 768px = tablet/mobile
+*/
+@media (max-width: 768px) {
+  /* Nav links hide karo mobile pe */
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: rgba(245, 240, 232, 0.98);
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    padding: 1.5rem 2rem;
+    gap: 1.25rem;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-toggle {
+    display: flex;  /* mobile pe dikhao */
+  }
+
+  /* Layouts: 2 column → 1 column */
+  .highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about-image-wrap {
+    position: static;  /* sticky hata do */
+    max-width: 280px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;  /* single column form */
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    flex-direction: column;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .highlights-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-filter {
+    gap: 0.4rem;
+  }
+}

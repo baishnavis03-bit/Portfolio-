@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Baishnavi Shandilya — reach out for collaborations, research discussions, or science communication.">
+  <title>Contact — Baishnavi Shandilya</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Baishnavi <span>Shandilya</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Contact</span>
+      </div>
+      <h1>Get In Touch</h1>
+      <p>Open for research discussions, collaborations, and science communication opportunities.</p>
+    </div>
+  </header>
+
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <!-- 2-column: info left, form right -->
+        <div class="contact-grid">
+
+          <!-- LEFT: Contact Information -->
+          <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>
+              Whether it's about neuroscience, biotechnology research,
+              scientific illustration, or just a conversation about science
+              and art — I'd love to hear from you.
+            </p>
+
+            <!-- Contact Details -->
+            <div class="contact-detail">
+
+              <div class="contact-detail-item">
+                <!-- Icon box -->
+                <div class="contact-icon">📍</div>
+                <div class="contact-detail-text">
+                  <strong>Location</strong>
+                  <span>West Bengal, India</span>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-icon">🎓</div>
+                <div class="contact-detail-text">
+                  <strong>University</strong>
+                  <span>MAKAUT (Maulana Abul Kalam Azad University of Technology)</span>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-icon">✉️</div>
+                <div class="contact-detail-text">
+                  <strong>Email</strong>
+                  <!-- 
+                    Apna email daalna ho toh:
+                    href="mailto:youremail@example.com"
+                    aur text bhi update karo
+                  -->
+                  <span><a href="mailto:baishnavi@example.com">baishnavi@example.com</a></span>
+                </div>
+              </div>
+
+            </div><!-- /contact-detail -->
+
+            <!-- What I'm open to -->
+            <div style="margin-top: 2rem; padding: 1.5rem; background: var(--mist); border: 1px solid var(--border);">
+              <p style="font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase; color: var(--rust); font-weight:500; margin-bottom: 0.75rem;">
+                Open To
+              </p>
+              <ul style="list-style: none; font-size: 0.88rem; color: #4a3e2e; display: flex; flex-direction: column; gap: 0.5rem;">
+                <li>— Research collaborations</li>
+                <li>— Neuroscience / biotech discussions</li>
+                <li>— Scientific illustration commissions</li>
+                <li>— Academic opportunities</li>
+                <li>— Science communication projects</li>
+              </ul>
+            </div>
+
+          </div><!-- /contact-info -->
+
+
+          <!-- RIGHT: Contact Form -->
+          <div class="contact-form">
+
+            <!-- Form heading -->
+            <h3 style="margin-bottom: 1.5rem; font-size: 1.3rem;">Send a Message</h3>
+
+            <!--
+              <form> element = data collect karne ke liye
+              action = kahan bhejein (Netlify/Formspree handle karega)
+              method="POST" = form data POST request mein jaayega
+              
+              Netlify pe host karne ke liye:
+              action="/thank-you" rakhna aur netlify auto-handle karega
+            -->
+            <form id="contactForm" action="#" method="POST">
+
+              <!-- Row 1: Name + Email side by side -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name <span>*</span></label>
+                  <!-- for="name" must match input id="name" — accessibility ke liye -->
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your full name"
+                    required
+                    <!-- required = browser khud validate karega -->
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address <span>*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="your@email.com"
+                    required
+                  >
+                </div>
+              </div><!-- /form-row -->
+
+              <!-- Subject dropdown -->
+              <div class="form-group">
+                <label for="subject">Subject <span>*</span></label>
+                <select id="subject" name="subject" required>
+                  <option value="" disabled selected>Select a topic</option>
+                  <option value="research">Research Collaboration</option>
+                  <option value="neuroscience">Neuroscience Discussion</option>
+                  <option value="illustration">Scientific Illustration</option>
+                  <option value="academic">Academic Opportunity</option>
+                  <option value="general">General Inquiry</option>
+                </select>
+              </div>
+
+              <!-- Affiliation (optional) -->
+              <div class="form-group">
+                <label for="affiliation">Your Affiliation (optional)</label>
+                <input
+                  type="text"
+                  id="affiliation"
+                  name="affiliation"
+                  placeholder="University / Organization"
+                >
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="message">Message <span>*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tell me what's on your mind..."
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Submit button + note -->
+              <div class="form-footer">
+                <p class="form-note">
+                  * Required fields. I typically respond within 2–3 days.
+                </p>
+                <button type="submit" class="btn btn-filled">Send Message</button>
+              </div>
+
+              <!-- Success message — JS se dikhega after submit -->
+              <div class="form-success" id="formSuccess">
+                ✓ &nbsp; Message sent! I'll get back to you soon.
+              </div>
+
+            </form>
+
+          </div><!-- /contact-form -->
+        </div><!-- /contact-grid -->
+      </div>
+    </section>
+
+
+    <!-- FAQ / Note strip -->
+    <section class="section" style="background: var(--mist); padding: 3.5rem 0;">
+      <div class="container">
+
+        <h2 class="section-title">Frequently Asked</h2>
+        <br>
+
+        <div class="card-grid" style="margin-top: 0;">
+
+          <div class="card">
+            <p class="card-tag">Response Time</p>
+            <h3>How fast do you reply?</h3>
+            <p>
+              Usually within 2–3 days for most messages.
+              For research inquiries, I try to respond within 24 hours.
+            </p>
+          </div>
+
+          <div class="card">
+            <p class="card-tag">Art Requests</p>
+            <h3>Do you take illustration commissions?</h3>
+            <p>
+              I keep my art personal by preference, but I'm open to
+              science communication and educational illustration projects —
+              especially biology-related work.
+            </p>
+          </div>
+
+          <div class="card">
+            <p class="card-tag">Collaboration</p>
+            <h3>What kind of projects interest you?</h3>
+            <p>
+              Neuroscience research, biotech innovation, bioinformatics,
+              science illustration, and anything at the intersection
+              of biology and visual communication.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Baishnavi <span style="color: var(--rust);">Shandilya</span></a>
+          <p>B.Sc. Biotechnology student at MAKAUT, West Bengal. Scientific illustrator. Future neuroscientist.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Interests</h5>
+          <ul>
+            <li><a href="#">Neuroscience</a></li>
+            <li><a href="#">Scientific Illustration</a></li>
+            <li><a href="#">Bioinformatics</a></li>
+            <li><a href="#">Biotechnology</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Baishnavi Shandilya. All rights reserved.</p>
+        <p class="made-with">B.Sc. Biotechnology · MAKAUT · West Bengal</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // NAV TOGGLE
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', function() { links.classList.toggle('open'); });
+    document.querySelectorAll('.nav-links a').forEach(function(l) {
+      l.addEventListener('click', function() { links.classList.remove('open'); });
+    });
+
+    // FORM VALIDATION + FAKE SUBMIT
+    // Actual form submission ke liye Netlify ya Formspree use karo
+    const form    = document.getElementById('contactForm');
+    const success = document.getElementById('formSuccess');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault(); // page reload mat karo
+
+      // Basic check — sab fields filled hain?
+      const name    = document.getElementById('name').value.trim();
+      const email   = document.getElementById('email').value.trim();
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !subject || !message) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+
+      // Email format validate karo (basic)
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        alert('Please enter a valid email address.');
+        return;
+      }
+
+      // Success dikhao (real hosting pe form data bheja jaayega)
+      success.style.display = 'block';
+      form.reset(); // form clear karo
+
+      // 5 seconds baad success message chhupao
+      setTimeout(function() {
+        success.style.display = 'none';
+      }, 5000);
+    });
+  </script>
+
+</body>
+</html>

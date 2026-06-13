@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Baishnavi Shandilya — Biotechnology research, scientific illustration, bioinformatics, and web development work.">
+  <title>Projects — Baishnavi Shandilya</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Baishnavi <span>Shandilya</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Projects</span>
+      </div>
+      <h1>Projects &amp; Work</h1>
+      <p>Research papers, scientific illustrations, bioinformatics pipelines, and web projects.</p>
+    </div>
+  </header>
+
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <!-- FILTER BUTTONS — JavaScript se filter hoga -->
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="bio">Biotechnology</button>
+          <button class="filter-btn" data-filter="art">Illustration</button>
+          <button class="filter-btn" data-filter="web">Web &amp; Informatics</button>
+          <button class="filter-btn" data-filter="research">Research</button>
+        </div>
+
+
+        <!-- PROJECT CARDS GRID -->
+        <!-- data-category = JavaScript filter ke liye custom attribute -->
+        <div class="card-grid" id="projectsGrid">
+
+
+          <!-- PROJECT 1: Microbots Research -->
+          <article class="project-card" data-category="research bio">
+
+            <!-- Image placeholder — yahan actual image aa sakti hai -->
+            <div class="project-img research">
+              <span class="project-img-label">🔬</span>
+            </div>
+
+            <div class="project-body">
+              <p class="card-tag">Research Paper · Nanotechnology</p>
+              <h3>MICROBOT — Medical Nanotechnology</h3>
+              <p>
+                Undergraduate research paper and science exhibition poster on
+                medical microbots for targeted drug delivery in the human body.
+                Covers design, locomotion mechanisms, and biomedical applications
+                of nano-scale robots. Assessed as the stronger entry in the
+                college competition.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Nanotechnology</span>
+                <span class="tag">Drug Delivery</span>
+                <span class="tag">Biomedical</span>
+                <span class="tag">Research</span>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- PROJECT 2: Bioinformatics Pipeline -->
+          <article class="project-card" data-category="web bio">
+
+            <div class="project-img web">
+              <span class="project-img-label">🧬</span>
+            </div>
+
+            <div class="project-body">
+              <p class="card-tag">Bioinformatics · Independent Study</p>
+              <h3>Insulin Protein Structure Pipeline</h3>
+              <p>
+                End-to-end bioinformatics analysis of the insulin protein.
+                Independently completed on Android without a computer:
+                NCBI sequence retrieval → BLAST alignment → Swiss-Model
+                3D structure prediction → UniProt annotation →
+                ClustalOmega multiple alignment → ORF Finder analysis.
+              </p>
+              <div class="project-tags">
+                <span class="tag">BLAST</span>
+                <span class="tag">Swiss-Model</span>
+                <span class="tag">UniProt</span>
+                <span class="tag">ClustalOmega</span>
+                <span class="tag">Insulin</span>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- PROJECT 3: GATE Mock Test -->
+          <article class="project-card" data-category="web">
+
+            <div class="project-img web">
+              <span class="project-img-label">📝</span>
+            </div>
+
+            <div class="project-body">
+              <p class="card-tag">Web Development · Educational Tool</p>
+              <h3>GATE BT 2026 Interactive Mock Test</h3>
+              <p>
+                Built an interactive 65-question mock test based on the
+                official IIT Guwahati GATE BT 2026 paper. Features full
+                countdown timer, auto-scoring, section-wise navigation,
+                and result analytics. All in plain HTML, CSS, and JavaScript.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">GATE BT</span>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- PROJECT 4: Portfolio Website -->
+          <article class="project-card" data-category="web">
+
+            <div class="project-img web">
+              <span class="project-img-label">🌐</span>
+            </div>
+
+            <div class="project-body">
+              <p class="card-tag">Web Development · Portfolio</p>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                Multi-page static portfolio built with semantic HTML5 and
+                external CSS3 — the very site you're visiting. Warm
+                paper-toned aesthetic, responsive for mobile,
+                organized with proper folder structure per academic best practices.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Responsive</span>
+                <span class="tag">Semantic Web</span>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- PROJECT 5: Lumina Gallery Website -->
+          <article class="project-card" data-category="web art">
+
+            <div class="project-img art">
+              <span class="project-img-label">🏛️</span>
+            </div>
+
+            <div class="project-body">
+              <p class="card-tag">Web Development · Academic Assignment</p>
+              <h3>Lumina Art Gallery Website</h3>
+              <p>
+                Luxury art gallery static website built as an academic
+                assignment. Features exhibition listings, artist profiles,
+                and collection pages. Dark-luxury aesthetic with gold
+                accents and responsive design.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">UI Design</span>
+                <span class="tag">Luxury Theme</span>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- PROJECT 6: Scientific Illustration -->
+          <article class="project-card" data-category="art">
+
+            <div class="project-img art">
+              <span class="project-img-label">🎨</span>
+            </div>
+
+            <div class="project-body">
+              <p class="card-tag">Scientific Illustration · Art</p>
+              <h3>Biology &amp; Nature Illustrations</h3>
+              <p>
+                18 years of art practice channeled into scientific illustration.
+                Detailed pencil sketches of biological structures, mixed-media
+                paintings, and decorative rangoli. Work kept personal rather
+                than commercial — deeply authentic visual expression.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Pencil Sketch</span>
+                <span class="tag">Watercolor</span>
+                <span class="tag">Mixed Media</span>
+                <span class="tag">Rangoli</span>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- PROJECT 7: Bioinformatics Workshop -->
+          <article class="project-card" data-category="bio research">
+
+            <div class="project-img bio">
+              <span class="project-img-label">🏫</span>
+            </div>
+
+            <div class="project-body">
+              <p class="card-tag">Workshop · SVIMS Kolkata</p>
+              <h3>Hands-on Bioinformatics Workshop</h3>
+              <p>
+                Attended a bioinformatics workshop at SVIMS Kolkata (May 2025).
+                Pre-prepared with a self-designed 5-module curriculum covering
+                BLAST types, E-value interpretation, Needleman-Wunsch vs.
+                Smith-Waterman algorithms, ClustalW, and MEGA phylogenetics.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Workshop</span>
+                <span class="tag">BLAST</span>
+                <span class="tag">MEGA</span>
+                <span class="tag">Algorithms</span>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- PROJECT 8: Parle Products Report -->
+          <article class="project-card" data-category="research bio">
+
+            <div class="project-img bio">
+              <span class="project-img-label">🏭</span>
+            </div>
+
+            <div class="project-body">
+              <p class="card-tag">Academic Report · Industrial Visit</p>
+              <h3>Industrial Visit — Parle Products</h3>
+              <p>
+                Formatted and structured an industrial visit report on
+                Parle Products in academic style. Covers food processing,
+                quality control, biotechnology applications in food industry,
+                and manufacturing workflows.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Food Biotech</span>
+                <span class="tag">Academic Writing</span>
+                <span class="tag">Industry</span>
+              </div>
+            </div>
+          </article>
+
+
+        </div><!-- /card-grid -->
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Baishnavi <span style="color: var(--rust);">Shandilya</span></a>
+          <p>B.Sc. Biotechnology student at MAKAUT, West Bengal. Scientific illustrator. Future neuroscientist.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Interests</h5>
+          <ul>
+            <li><a href="#">Neuroscience</a></li>
+            <li><a href="#">Scientific Illustration</a></li>
+            <li><a href="#">Bioinformatics</a></li>
+            <li><a href="#">Biotechnology</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Baishnavi Shandilya. All rights reserved.</p>
+        <p class="made-with">B.Sc. Biotechnology · MAKAUT · West Bengal</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // NAV TOGGLE
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', function() { links.classList.toggle('open'); });
+    document.querySelectorAll('.nav-links a').forEach(function(link) {
+      link.addEventListener('click', function() { links.classList.remove('open'); });
+    });
+
+    // PROJECT FILTER
+    // Har filter button pe click karne se sirf us category ke cards dikhenge
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterBtns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+
+        // Active class update karo
+        filterBtns.forEach(function(b) { b.classList.remove('active'); });
+        this.classList.add('active');
+
+        // Kaunsa filter select hua
+        const filter = this.getAttribute('data-filter');
+
+        projectCards.forEach(function(card) {
+          const categories = card.getAttribute('data-category');
+
+          if (filter === 'all' || categories.includes(filter)) {
+            // Card dikhao
+            card.style.display = 'block';
+            card.style.animation = 'fadeIn 0.3s ease';
+          } else {
+            // Card chhupao
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+
+  <!-- Fade-in animation for filtered cards -->
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+</body>
+</html>
